@@ -1,17 +1,25 @@
 {
-    "name": "yunuskorkmaz.github.io",
-    "version": "1.0.0",
-    "repository": "https://github.com/yunuskorkmaz/yunuskorkmaz.github.io",
-    "author": "Yunus Korkmaz",
-    "license": "MIT",
-    "scripts": {
-        "start": "gitfolio run",
-        "publish": "ncp ./dist ./ && rimraf ./dist/",
-        "cancel:build": "gitfolio build yunuskorkmaz --sort pushed --order desc --theme dark --twitter yunuskorkmaz --linkedin yunus-korkmaz"
-    },
-    "dependencies": {
-        "gitfolio": "^0.1.5",
-        "ncp": "^2.0.0",
-        "rimraf": "^3.0.0"
-    }
+  "name": "app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.97.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.3"
+  }
 }
